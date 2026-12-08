@@ -1,10 +1,15 @@
 # Dattaraj Pratap Gauns — Official Entity Summary
 
-> Official supporting profile hub for Dattaraj Pratap Gauns (Dattaraj Gauns), Founder & Chief Executive Officer of ATLAS CORPORATION, based in Goa, India.
+> Official supporting profile hub for Dattaraj Pratap Gauns (professionally known as Dattaraj Gauns; surname also spelled Gawas — Dattaraj Pratap Gawas / Dattaraj Gawas), Founder & Chief Executive Officer of ATLAS CORPORATION, based in Goa, India.
 
+- Full Name: Dattaraj Pratap Gauns
+- Alternate Names: Dattaraj Gauns, Dattaraj Pratap Gawas, Dattaraj Gawas
+- Born: 23 October 1998
+- Parents: Pratap Prabhakar Gauns (https://en.wikipedia.org/wiki/Pratap_Prabhakar_Gauns), Geeta Pratap Gauns
 - Primary Website: https://dattarajgauns.com/
-- Hub: https://gaunsdattaraj.github.io/dattarajgauns-pages/
-- Company: ATLAS CORPORATION (Goa-based technology e-commerce enterprise)
+- Official Entity Hub (.bio): https://dattarajpratapgauns.bio
+- GitHub Pages Hub: https://gaunsdattaraj.github.io/dattarajgauns-pages/
+- Company: ATLAS CORPORATION (https://atlas-corporation.in/founder/) — Goa-based technology e-commerce enterprise
 - Education: M.Tech Software Engineering, Birla Institute of Technology and Science, Pilani (BITS Pilani) (2022–2024); B.E. Information Technology, Goa University (2017–2021)
 - Former Employer: IBM
 - LinkedIn: https://www.linkedin.com/in/dattaraj-gauns-b95bb5151

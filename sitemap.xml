@@ -4,30 +4,14 @@
   <url>
     <loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/</loc>
     <lastmod>2026-12-08</lastmod>
-    <image:image>
-      <image:loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/dattaraj-gauns.png</image:loc>
-    </image:image>
+    <image:image><image:loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/dattaraj-gauns.png</image:loc></image:image>
+    <image:image><image:loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/dattaraj-pratap-gauns-founder-goa.png</image:loc></image:image>
+    <image:image><image:loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/dattaraj-pratap-gauns-atlas-corporation-delivery-goa.png</image:loc></image:image>
+    <image:image><image:loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/dattaraj-pratap-gauns-bits-pilani-alumnus.png</image:loc></image:image>
+    <image:image><image:loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/dattaraj-pratap-gauns-goa-portrait.png</image:loc></image:image>
   </url>
-  <url>
-    <loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/atlas-corporation.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <image:image>
-      <image:loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/dattaraj-gauns.png</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/biography.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <image:image>
-      <image:loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/dattaraj-gauns.png</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/technology-ai.html</loc>
-    <lastmod>2026-12-07</lastmod>
-  </url>
-  <url>
-    <loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/goa-vision.html</loc>
-    <lastmod>2026-12-07</lastmod>
-  </url>
+  <url><loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/atlas-corporation.html</loc><lastmod>2026-12-08</lastmod><image:image><image:loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/dattaraj-pratap-gauns-atlas-corporation-delivery-goa.png</image:loc></image:image></url>
+  <url><loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/biography.html</loc><lastmod>2026-12-08</lastmod><image:image><image:loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/dattaraj-pratap-gauns-founder-goa.png</image:loc></image:image></url>
+  <url><loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/technology-ai.html</loc><lastmod>2026-12-08</lastmod><image:image><image:loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/dattaraj-pratap-gauns-bits-pilani-alumnus.png</image:loc></image:image></url>
+  <url><loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/goa-vision.html</loc><lastmod>2026-12-08</lastmod><image:image><image:loc>https://gaunsdattaraj.github.io/dattarajgauns-pages/dattaraj-pratap-gauns-goa-portrait.png</image:loc></image:image></url>
 </urlset>
