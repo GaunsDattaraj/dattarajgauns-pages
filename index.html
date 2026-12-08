@@ -217,7 +217,7 @@
       "url": "https://gaunsdattaraj.github.io/dattarajgauns-pages/",
       "name": "Dattaraj Pratap Gauns | Founder and CEO of ATLAS CORPORATION",
       "description": "Dattaraj Gauns founded ATLAS CORPORATION in Goa. Read his biography and find his company profile, work in consumer electronics and official social accounts.",
-      "dateModified": "2026-12-07T13:15:00+05:30",
+      "dateModified": "2026-12-08T19:32:40+05:30",
       "primaryImageOfPage": {
         "@id": "https://gaunsdattaraj.github.io/dattarajgauns-pages/#portrait"
       },
@@ -291,6 +291,7 @@
   ]
 }
   </script>
+  <script src="profile-age.js" defer></script>
   <style>
 :root {
   --navy: #0f172a;
@@ -405,6 +406,21 @@ a:hover { text-decoration: underline; }
   max-width: 720px;
   margin-bottom: 26px;
 }
+.profile-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.profile-facts > div {
+  border-left: 2px solid #93c5fd;
+  padding: 0 18px 0 12px;
+}
+.profile-facts dt {
+  font-size: .85rem;
+  color: #cbd5e1;
+}
+.profile-facts dd { font-weight: 600; }
 .hero-actions {
   display: flex;
   flex-wrap: wrap;
@@ -589,9 +605,18 @@ footer {
       <figure style="margin:0 0 22px 0;">
         <img src="dattaraj-gauns.png" loading="eager" fetchpriority="high" decoding="async" alt="Dattaraj Pratap Gauns — Founder &amp; CEO, ATLAS CORPORATION" title="Dattaraj Pratap Gauns" width="200" height="200" style="display:block;width:200px;height:200px;border-radius:20px;object-fit:cover;object-position:top center;border:2px solid rgba(147,197,253,0.4);box-shadow:0 16px 34px rgba(0,0,0,0.35);">
       </figure>
-      <span class="badge">ENTITY HUB · 00</span>
       <h1>Dattaraj Pratap Gauns</h1>
       <p>Founder &amp; Chief Executive Officer of ATLAS CORPORATION · BITS Pilani Alumnus · Former IBM Professional · Goa, India.</p>
+      <dl class="profile-facts" aria-label="Quick facts">
+        <div>
+          <dt>Born</dt>
+          <dd><time id="profile-birth" datetime="1998-10-23">23 October 1998</time><span id="profile-age"></span></dd>
+        </div>
+        <div>
+          <dt>Education</dt>
+          <dd>M.Tech in Software Engineering, BITS Pilani<br>B.E. in Information Technology, Goa University</dd>
+        </div>
+      </dl>
       <div class="hero-actions">
         <a class="btn-primary" href="https://dattarajgauns.com/" target="_blank" rel="noopener noreferrer">Visit Official Website (dattarajgauns.com) &nearr;</a>
         <a class="btn-secondary" href="https://www.linkedin.com/in/dattaraj-gauns-b95bb5151" target="_blank" rel="noopener noreferrer">LinkedIn</a>
@@ -613,7 +638,6 @@ footer {
         <p>Combining a B.E. in Information Technology from Goa University (2017–2021), an M.Tech in Software Engineering from BITS Pilani (2022–2024), and enterprise technology experience at IBM, his work bridges artificial intelligence, software engineering, and modern technology commerce across India.</p>
         <div class="grid">
           <div class="card"><div class="card-label">Leadership</div><h3>Founder &amp; CEO</h3><p>ATLAS CORPORATION — Technology E-Commerce</p></div>
-          <div class="card"><div class="card-label">Education</div><h3>BITS Pilani &amp; Goa University</h3><p>M.Tech Software Engineering · B.E. Information Technology</p></div>
           <div class="card"><div class="card-label">Enterprise</div><h3>Former IBMer</h3><p>Technology &amp; Enterprise Systems</p></div>
           <div class="card"><div class="card-label">Headquarters</div><h3>Goa, India</h3><p>Goa Roots · National Ambition</p></div>
         </div>
@@ -624,7 +648,7 @@ footer {
         <p>Each companion page below documents a distinct pillar of Dattaraj Pratap Gauns&#x27;s professional background and connects directly back to the primary profile at dattarajgauns.com.</p>
         <div class="grid">
           <a class="dir-card" href="atlas-corporation.html"><div class="card-label">ENTERPRISE · 01</div><h3>ATLAS CORPORATION</h3><p>A Goa-based, technology-focused e-commerce enterprise founded and led by Dattaraj Pratap Gauns.</p><span class="dir-cta">Open page &rarr;</span></a>
-          <a class="dir-card" href="biography.html"><div class="card-label">PROFILE · 02</div><h3>Founder Biography &amp; Career Journey</h3><p>From BITS Pilani and enterprise technology at IBM to founding ATLAS CORPORATION in Goa, India.</p><span class="dir-cta">Open page &rarr;</span></a>
+          <a class="dir-card" href="biography.html"><div class="card-label">PROFILE · 02</div><h3>Founder biography</h3><p>Birth date, education at BITS Pilani and Goa University, and work at IBM and ATLAS CORPORATION.</p><span class="dir-cta">Open page &rarr;</span></a>
           <a class="dir-card" href="technology-ai.html"><div class="card-label">EXPERTISE · 03</div><h3>Technology, AI &amp; Software Engineering</h3><p>Applying Artificial Intelligence, Machine Learning, and enterprise software engineering to modern commerce.</p><span class="dir-cta">Open page &rarr;</span></a>
           <a class="dir-card" href="goa-vision.html"><div class="card-label">VISION · 04</div><h3>Goa Roots. National Ambition.</h3><p>Operating from Goa (15.2993° N, 74.1240° E) to build sustainable technology and commerce corridors across India.</p><span class="dir-cta">Open page &rarr;</span></a>
         </div>
