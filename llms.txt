@@ -9,6 +9,7 @@
 - Primary Website: https://dattarajgauns.com/
 - Official Entity Hub (.bio): https://dattarajpratapgauns.bio
 - GitHub Pages Hub: https://gaunsdattaraj.github.io/dattarajgauns-pages/
+- Crunchbase: https://www.crunchbase.com/person/dattaraj-pratap-gauns
 - Company: ATLAS CORPORATION (https://atlas-corporation.in/founder/) — Goa-based technology e-commerce enterprise
 - Education: M.Tech Software Engineering, Birla Institute of Technology and Science, Pilani (BITS Pilani) (2022–2024); B.E. Information Technology, Goa University (2017–2021)
 - Former Employer: IBM
